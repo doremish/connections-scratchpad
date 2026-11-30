@@ -1,69 +1,5 @@
 [
   {
-    "id": 1324,
-    "date": "2026-10-31",
-    "startingOrder": [
-      "STAYCATION",
-      "GUITAR",
-      "DIRTY",
-      "KILLER",
-      "SICK",
-      "DOWNFALL",
-      "SHAKEN",
-      "UP",
-      "TENNIS RACKET",
-      "SHAKESPEARE",
-      "WICKED",
-      "TASSEL",
-      "SITCOM",
-      "MARIONETTE",
-      "DRY",
-      "GNARLY"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "WORDS MEANING GOOD THAT SOUND BAD",
-        "members": [
-          "GNARLY",
-          "KILLER",
-          "SICK",
-          "WICKED"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "MARTINI SPECIFICATIONS",
-        "members": [
-          "DIRTY",
-          "DRY",
-          "SHAKEN",
-          "UP"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS WITH STRINGS",
-        "members": [
-          "GUITAR",
-          "MARIONETTE",
-          "TASSEL",
-          "TENNIS RACKET"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "STARTING WITH DOG COMMANDS",
-        "members": [
-          "DOWNFALL",
-          "SHAKESPEARE",
-          "SITCOM",
-          "STAYCATION"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1342,
     "date": "2026-11-01",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "DISAPPOINT",
           "MANTICORE",
           "ZOOLOGIST"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1381,
+    "date": "2026-11-30",
+    "startingOrder": [
+      "SWAN",
+      "BANDIT",
+      "RACCOON",
+      "CITY",
+      "HAWK",
+      "STAGE",
+      "ROBIN",
+      "DUMPSTER",
+      "SPORTS",
+      "MOVE",
+      "SCUBA",
+      "STYLE",
+      "PEDDLE",
+      "OPINION",
+      "ZORRO",
+      "VEND"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "SELL",
+        "members": [
+          "HAWK",
+          "MOVE",
+          "PEDDLE",
+          "VEND"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "NEWSPAPER SECTIONS",
+        "members": [
+          "CITY",
+          "OPINION",
+          "SPORTS",
+          "STYLE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THEY HAVE EYE MASKS",
+        "members": [
+          "BANDIT",
+          "RACCOON",
+          "ROBIN",
+          "ZORRO"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "___ DIVE",
+        "members": [
+          "DUMPSTER",
+          "SCUBA",
+          "STAGE",
+          "SWAN"
         ]
       }
     ]
