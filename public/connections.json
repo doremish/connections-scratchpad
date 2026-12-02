@@ -1,69 +1,5 @@
 [
   {
-    "id": 1344,
-    "date": "2026-11-02",
-    "startingOrder": [
-      "MEDICINE CABINET",
-      "COMPASS",
-      "FOG MACHINE",
-      "INCENSE",
-      "WATERFALL",
-      "DISCO BALL",
-      "NETTLE",
-      "HIKING BOOTS",
-      "DRESSING ROOM",
-      "DRY ICE",
-      "WATER BOTTLE",
-      "WIND UP",
-      "PIQUE",
-      "KALEIDOSCOPE",
-      "HUMIDIFIER",
-      "BACKPACK"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "THINGS TO BRING ON A TREK",
-        "members": [
-          "BACKPACK",
-          "COMPASS",
-          "HIKING BOOTS",
-          "WATER BOTTLE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ANGER",
-        "members": [
-          "INCENSE",
-          "NETTLE",
-          "PIQUE",
-          "WIND UP"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "MIST MAKERS",
-        "members": [
-          "DRY ICE",
-          "FOG MACHINE",
-          "HUMIDIFIER",
-          "WATERFALL"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS WITH MIRRORS",
-        "members": [
-          "DISCO BALL",
-          "DRESSING ROOM",
-          "KALEIDOSCOPE",
-          "MEDICINE CABINET"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1345,
     "date": "2026-11-03",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "CHI",
           "MO",
           "TINSEL"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1384,
+    "date": "2026-12-02",
+    "startingOrder": [
+      "LOTION",
+      "BASKET",
+      "HOSE",
+      "AGAIN",
+      "BALLOON",
+      "PLOTZ",
+      "OVER",
+      "HAMMOCK",
+      "SHED",
+      "TRACTOR",
+      "BURNER",
+      "ANEW",
+      "PARCELLS",
+      "ONCE MORE",
+      "BIRDBATH",
+      "SANDBAGS"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "FROM THE TOP",
+        "members": [
+          "AGAIN",
+          "ANEW",
+          "ONCE MORE",
+          "OVER"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS SEEN IN A YARD",
+        "members": [
+          "BIRDBATH",
+          "HAMMOCK",
+          "HOSE",
+          "SHED"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "PARTS OF A HOT AIR BALLOON",
+        "members": [
+          "BALLOON",
+          "BASKET",
+          "BURNER",
+          "SANDBAGS"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "STARTING WITH PIECES OF LAND",
+        "members": [
+          "LOTION",
+          "PARCELLS",
+          "PLOTZ",
+          "TRACTOR"
         ]
       }
     ]
