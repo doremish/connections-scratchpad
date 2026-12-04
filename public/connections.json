@@ -1,69 +1,5 @@
 [
   {
-    "id": 1355,
-    "date": "2026-11-04",
-    "startingOrder": [
-      "FLY",
-      "POKE",
-      "IRON",
-      "WORKS",
-      "WOOD",
-      "WRING",
-      "WEDGE",
-      "BLEACH",
-      "PUTTER",
-      "CRACKER",
-      "DOORSTOP",
-      "LOLL",
-      "FLATIRON BUILDING",
-      "SHUFFLE",
-      "TUMBLE DRY",
-      "PIE SLICE"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "TRIANGULAR PRISMS WITH A SHARP EDGE",
-        "members": [
-          "DOORSTOP",
-          "FLATIRON BUILDING",
-          "PIE SLICE",
-          "WEDGE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "WORDS AFTER \"DO NOT\" ON A CARE LABEL",
-        "members": [
-          "BLEACH",
-          "IRON",
-          "TUMBLE DRY",
-          "WRING"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "MOVE IDLY, WITH \"AROUND\"",
-        "members": [
-          "LOLL",
-          "POKE",
-          "PUTTER",
-          "SHUFFLE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "FIRE___",
-        "members": [
-          "CRACKER",
-          "FLY",
-          "WOOD",
-          "WORKS"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1353,
     "date": "2026-11-05",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "RAN MADLY",
           "SAW NOTHING",
           "TAXES"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1386,
+    "date": "2026-12-04",
+    "startingOrder": [
+      "THROWN",
+      "RANK",
+      "CAST",
+      "RATING",
+      "ORDER",
+      "LIEU",
+      "RIPE",
+      "CLASS",
+      "JAWN",
+      "FUNKY",
+      "FAMILY",
+      "RUNTIME",
+      "FOUL",
+      "SYNOPSIS",
+      "CANNES",
+      "KINGDOM"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "STINKY",
+        "members": [
+          "FOUL",
+          "FUNKY",
+          "RANK",
+          "RIPE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "MOVIE LISTING INFO",
+        "members": [
+          "CAST",
+          "RATING",
+          "RUNTIME",
+          "SYNOPSIS"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "TAXONOMIC RANKS",
+        "members": [
+          "CLASS",
+          "FAMILY",
+          "KINGDOM",
+          "ORDER"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "HOMOPHONES OF SLANG FOR TOILET",
+        "members": [
+          "CANNES",
+          "JAWN",
+          "LIEU",
+          "THROWN"
         ]
       }
     ]
