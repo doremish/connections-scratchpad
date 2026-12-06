@@ -1,69 +1,5 @@
 [
   {
-    "id": 1346,
-    "date": "2026-11-06",
-    "startingOrder": [
-      "BACKUP",
-      "PICKUP",
-      "MAKEUP",
-      "HOT ROD",
-      "FLATBED",
-      "FABRIC",
-      "EXTRA",
-      "WOOLENS",
-      "TRAFFIC CONE",
-      "SEMI",
-      "CONSTITUTION",
-      "REPLACEMENT",
-      "SPARE",
-      "OSIRIS",
-      "STRUCTURE",
-      "TANKER"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "COMPOSITION",
-        "members": [
-          "CONSTITUTION",
-          "FABRIC",
-          "MAKEUP",
-          "STRUCTURE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "COPY",
-        "members": [
-          "BACKUP",
-          "EXTRA",
-          "REPLACEMENT",
-          "SPARE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "KINDS OF TRUCKS",
-        "members": [
-          "FLATBED",
-          "PICKUP",
-          "SEMI",
-          "TANKER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDING IN PARTS OF THE EYE",
-        "members": [
-          "HOT ROD",
-          "OSIRIS",
-          "TRAFFIC CONE",
-          "WOOLENS"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1350,
     "date": "2026-11-07",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "CALDER SCULPTURE",
           "PHONE",
           "PORTABLE"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1390,
+    "date": "2026-12-06",
+    "startingOrder": [
+      "TEAPOT",
+      "FIGHTER",
+      "LETTER",
+      "STAMP",
+      "ADDRESS",
+      "SIGNATURE",
+      "LEGAL",
+      "TABLOID",
+      "DISPATCH",
+      "WATER COOLER",
+      "CALLING CARD",
+      "SMARTS",
+      "GRAPEVINE",
+      "COMMUNICATION",
+      "HALLMARK",
+      "MISSIVE"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "WRITTEN MESSAGE",
+        "members": [
+          "COMMUNICATION",
+          "DISPATCH",
+          "LETTER",
+          "MISSIVE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "IDENTIFYING TRAIT",
+        "members": [
+          "CALLING CARD",
+          "HALLMARK",
+          "SIGNATURE",
+          "STAMP"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "PLACES TO GET THE TEA",
+        "members": [
+          "GRAPEVINE",
+          "TABLOID",
+          "TEAPOT",
+          "WATER COOLER"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "STREET ___",
+        "members": [
+          "ADDRESS",
+          "FIGHTER",
+          "LEGAL",
+          "SMARTS"
         ]
       }
     ]
