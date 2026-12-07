@@ -1,69 +1,5 @@
 [
   {
-    "id": 1350,
-    "date": "2026-11-07",
-    "startingOrder": [
-      "POLO",
-      "EASTER",
-      "NEW",
-      "CLONE",
-      "RHODE",
-      "RINGER",
-      "SOON",
-      "TREASURE",
-      "HENLEY",
-      "BOUNTY",
-      "NORTH",
-      "CANE",
-      "SPOILS",
-      "SOUTH",
-      "RAGLAN",
-      "BOOTY"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "PIRATE'S PLUNDER",
-        "members": [
-          "BOOTY",
-          "BOUNTY",
-          "SPOILS",
-          "TREASURE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "KINDS OF SHIRTS",
-        "members": [
-          "HENLEY",
-          "POLO",
-          "RAGLAN",
-          "RINGER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "FIRST WORDS OF U.S. STATE NAMES",
-        "members": [
-          "NEW",
-          "NORTH",
-          "RHODE",
-          "SOUTH"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDS OF STORM TYPES",
-        "members": [
-          "CANE",
-          "CLONE",
-          "EASTER",
-          "SOON"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1351,
     "date": "2026-11-08",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "FIGHTER",
           "LEGAL",
           "SMARTS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1394,
+    "date": "2026-12-07",
+    "startingOrder": [
+      "ION",
+      "LEAF",
+      "TRAFFIC",
+      "STEM",
+      "THUMB",
+      "CAP",
+      "ANTHER",
+      "SKIM",
+      "BUD",
+      "GILLS",
+      "FLIP",
+      "PILOT",
+      "UMA",
+      "UV",
+      "IGER",
+      "SPORES"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "RIFFLE (THROUGH)",
+        "members": [
+          "FLIP",
+          "LEAF",
+          "SKIM",
+          "THUMB"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "PARTS OF A MUSHROOM",
+        "members": [
+          "CAP",
+          "GILLS",
+          "SPORES",
+          "STEM"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "___ LIGHT",
+        "members": [
+          "BUD",
+          "PILOT",
+          "TRAFFIC",
+          "UV"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "BIG CATS MINUS FIRST LETTER",
+        "members": [
+          "ANTHER",
+          "IGER",
+          "ION",
+          "UMA"
         ]
       }
     ]
