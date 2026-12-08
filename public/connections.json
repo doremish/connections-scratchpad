@@ -1,69 +1,5 @@
 [
   {
-    "id": 1351,
-    "date": "2026-11-08",
-    "startingOrder": [
-      "CUT",
-      "LEAK",
-      "CONTEXT",
-      "CARAT",
-      "BUILT",
-      "BLOWOUT",
-      "CLARITY",
-      "CHARRED",
-      "COLOR",
-      "KORN",
-      "INSIGHT",
-      "EXTENSIONS",
-      "RIPPED",
-      "TRIM",
-      "JACKED",
-      "PERSPECTIVE"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "MUSCULAR",
-        "members": [
-          "BUILT",
-          "CUT",
-          "JACKED",
-          "RIPPED"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "HAIR SALON SERVICES",
-        "members": [
-          "BLOWOUT",
-          "COLOR",
-          "EXTENSIONS",
-          "TRIM"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS THAT HELP MAKE SENSE OF A SITUATION",
-        "members": [
-          "CLARITY",
-          "CONTEXT",
-          "INSIGHT",
-          "PERSPECTIVE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "VEGETABLE HOMOPHONES",
-        "members": [
-          "CARAT",
-          "CHARRED",
-          "KORN",
-          "LEAK"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1366,
     "date": "2026-11-09",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "IGER",
           "ION",
           "UMA"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1391,
+    "date": "2026-12-08",
+    "startingOrder": [
+      "CRANE",
+      "CUPID",
+      "CALCULATOR",
+      "PLATEAU",
+      "GRIND",
+      "ELEVATOR",
+      "STRAIN",
+      "FORKLIFT",
+      "MEASURE",
+      "REACH",
+      "SPOONERISM",
+      "TELEPHONE",
+      "ATM",
+      "BREW",
+      "STRETCH",
+      "POUR"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "EXTEND WITH EFFORT",
+        "members": [
+          "CRANE",
+          "REACH",
+          "STRAIN",
+          "STRETCH"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS WITH NUMBERED BUTTONS",
+        "members": [
+          "ATM",
+          "CALCULATOR",
+          "ELEVATOR",
+          "TELEPHONE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "COFFEE-MAKING VERBS",
+        "members": [
+          "BREW",
+          "GRIND",
+          "MEASURE",
+          "POUR"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "STARTING WITH TABLEWARE",
+        "members": [
+          "CUPID",
+          "FORKLIFT",
+          "PLATEAU",
+          "SPOONERISM"
         ]
       }
     ]
