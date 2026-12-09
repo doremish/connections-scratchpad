@@ -1,69 +1,5 @@
 [
   {
-    "id": 1366,
-    "date": "2026-11-09",
-    "startingOrder": [
-      "STEAK KNIFE",
-      "CARD SHARK",
-      "CON JOB",
-      "BOOTCUT",
-      "NAVY SEAL",
-      "SHELL GAME",
-      "MINT LEAF",
-      "GAMMA RAY",
-      "TAPE DISPENSER",
-      "LOW-RISE",
-      "FUN SPONGE",
-      "RIP-OFF",
-      "SKINNY",
-      "FLIMFLAM",
-      "GRAPEFRUIT SPOON",
-      "DISTRESSED"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "DECEITFUL SCHEME",
-        "members": [
-          "CON JOB",
-          "FLIMFLAM",
-          "RIP-OFF",
-          "SHELL GAME"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "JEANS DESCRIPTORS",
-        "members": [
-          "BOOTCUT",
-          "DISTRESSED",
-          "LOW-RISE",
-          "SKINNY"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS WITH SERRATED EDGES",
-        "members": [
-          "GRAPEFRUIT SPOON",
-          "MINT LEAF",
-          "STEAK KNIFE",
-          "TAPE DISPENSER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDING IN SEA CREATURES",
-        "members": [
-          "CARD SHARK",
-          "FUN SPONGE",
-          "GAMMA RAY",
-          "NAVY SEAL"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1361,
     "date": "2026-11-10",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "FORKLIFT",
           "PLATEAU",
           "SPOONERISM"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1399,
+    "date": "2026-12-09",
+    "startingOrder": [
+      "GANDER",
+      "STRING",
+      "SCALES",
+      "FINS",
+      "BULL",
+      "GOOSE",
+      "MASK",
+      "BILLY",
+      "RAM",
+      "TANK",
+      "LOOK",
+      "PUTTY",
+      "PEEP",
+      "LION",
+      "REGULATOR",
+      "GLANCE"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "GLIMPSE",
+        "members": [
+          "GANDER",
+          "GLANCE",
+          "LOOK",
+          "PEEP"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "SCUBA GEAR",
+        "members": [
+          "FINS",
+          "MASK",
+          "REGULATOR",
+          "TANK"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "ZODIAC SYMBOLS",
+        "members": [
+          "BULL",
+          "LION",
+          "RAM",
+          "SCALES"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "SILLY ___",
+        "members": [
+          "BILLY",
+          "GOOSE",
+          "PUTTY",
+          "STRING"
         ]
       }
     ]
