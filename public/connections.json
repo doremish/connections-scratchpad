@@ -1,69 +1,5 @@
 [
   {
-    "id": 1352,
-    "date": "2026-11-12",
-    "startingOrder": [
-      "GREAT SCOTT",
-      "ROCKY ROAD",
-      "YOU'RE TOAST",
-      "FLUX CAPACITOR",
-      "MOONLIGHT SONATA",
-      "JIMINY CRICKET",
-      "MARTY MCFLY",
-      "COMEDY ROAST",
-      "DOC BROWN",
-      "CHANGE PURSE",
-      "ARCTIC CHAR",
-      "GOOD HEAVENS",
-      "SHIFT DRESS",
-      "GLADIATOR SANDALS",
-      "HOLY SMOKES",
-      "SWING SET"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "\"GADZOOKS!\"",
-        "members": [
-          "GOOD HEAVENS",
-          "GREAT SCOTT",
-          "HOLY SMOKES",
-          "JIMINY CRICKET"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "STARTING WITH VARIATIONS",
-        "members": [
-          "CHANGE PURSE",
-          "FLUX CAPACITOR",
-          "SHIFT DRESS",
-          "SWING SET"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDING IN WAYS TO COOK THINGS",
-        "members": [
-          "ARCTIC CHAR",
-          "COMEDY ROAST",
-          "DOC BROWN",
-          "YOU'RE TOAST"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "STARTING WITH BEST PICTURE OSCAR WINNERS",
-        "members": [
-          "GLADIATOR SANDALS",
-          "MARTY MCFLY",
-          "MOONLIGHT SONATA",
-          "ROCKY ROAD"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1360,
     "date": "2026-11-13",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "DELICATE",
           "GENT",
           "GINGER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1388,
+    "date": "2026-12-12",
+    "startingOrder": [
+      "URCHIN",
+      "SAKE",
+      "SINISTER",
+      "HEDGEHOG",
+      "GOOD",
+      "VERMOUTH",
+      "HIGHBROW",
+      "PORT",
+      "GORILLA",
+      "BENEFIT",
+      "LEFT",
+      "INTEREST",
+      "DIAGNOSE",
+      "PLUMBER",
+      "WEST",
+      "TOMB RAIDER"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "PERSONAL WELL-BEING",
+        "members": [
+          "BENEFIT",
+          "GOOD",
+          "INTEREST",
+          "SAKE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "VIDEO GAME PROTAGONISTS, DESCRIPTIVELY",
+        "members": [
+          "GORILLA",
+          "HEDGEHOG",
+          "PLUMBER",
+          "TOMB RAIDER"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "LEFT, IN DIFFERENT CONTEXTS",
+        "members": [
+          "LEFT",
+          "PORT",
+          "SINISTER",
+          "WEST"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "ENDING IN PARTS OF THE FACE",
+        "members": [
+          "DIAGNOSE",
+          "HIGHBROW",
+          "URCHIN",
+          "VERMOUTH"
         ]
       }
     ]
