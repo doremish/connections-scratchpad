@@ -1,69 +1,5 @@
 [
   {
-    "id": 1360,
-    "date": "2026-11-13",
-    "startingOrder": [
-      "PRESS",
-      "BARGE",
-      "SCROLL",
-      "WATER SKIER",
-      "SURF",
-      "TEASER",
-      "WAVES",
-      "TRAILER",
-      "TRUST",
-      "EXPOSURE",
-      "SEARCH",
-      "FREEZE",
-      "COVERAGE",
-      "GLIDER",
-      "PUBLICITY",
-      "BROWSE"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "USE THE INTERNET",
-        "members": [
-          "BROWSE",
-          "SCROLL",
-          "SEARCH",
-          "SURF"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "MEDIA ATTENTION",
-        "members": [
-          "COVERAGE",
-          "EXPOSURE",
-          "PRESS",
-          "PUBLICITY"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS THAT ARE TOWED",
-        "members": [
-          "BARGE",
-          "GLIDER",
-          "TRAILER",
-          "WATER SKIER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "BRAIN ___",
-        "members": [
-          "FREEZE",
-          "TEASER",
-          "TRUST",
-          "WAVES"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1348,
     "date": "2026-11-14",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "HIGHBROW",
           "URCHIN",
           "VERMOUTH"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1397,
+    "date": "2026-12-13",
+    "startingOrder": [
+      "SAFETY",
+      "SCREEN",
+      "CHEERIO",
+      "BEER",
+      "BUBBLE BATH",
+      "PEACE",
+      "SWIMMING",
+      "WHITECAP",
+      "COVER",
+      "LATER",
+      "SKI",
+      "CAPPUCCINO",
+      "DISGUISE",
+      "NIGHT VISION",
+      "FRONT",
+      "TOODLES"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "\"BYE!\"",
+        "members": [
+          "CHEERIO",
+          "LATER",
+          "PEACE",
+          "TOODLES"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "FACADE",
+        "members": [
+          "COVER",
+          "DISGUISE",
+          "FRONT",
+          "SCREEN"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS WITH FOAMY TOPS",
+        "members": [
+          "BEER",
+          "BUBBLE BATH",
+          "CAPPUCCINO",
+          "WHITECAP"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "KINDS OF GOGGLES",
+        "members": [
+          "NIGHT VISION",
+          "SAFETY",
+          "SKI",
+          "SWIMMING"
         ]
       }
     ]
