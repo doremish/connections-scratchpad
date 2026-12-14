@@ -1,69 +1,5 @@
 [
   {
-    "id": 1348,
-    "date": "2026-11-14",
-    "startingOrder": [
-      "COMPLEX",
-      "CHESS",
-      "BATTLE",
-      "ADVANCED",
-      "MARRIAGE",
-      "PROGRESSIVE",
-      "CENTER",
-      "MOTTLE",
-      "GO",
-      "FACILITY",
-      "MODERN",
-      "OTHELLO",
-      "TRIB",
-      "STRATEGO",
-      "CAMPUS",
-      "FOREMOST"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "CUTTING-EDGE",
-        "members": [
-          "ADVANCED",
-          "FOREMOST",
-          "MODERN",
-          "PROGRESSIVE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "LOCATIONS FOR AN INSTITUTION",
-        "members": [
-          "CAMPUS",
-          "CENTER",
-          "COMPLEX",
-          "FACILITY"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "STRATEGY BOARD GAMES",
-        "members": [
-          "CHESS",
-          "GO",
-          "OTHELLO",
-          "STRATEGO"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "BABY GEAR WITH FIRST LETTER CHANGED",
-        "members": [
-          "BATTLE",
-          "MARRIAGE",
-          "MOTTLE",
-          "TRIB"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1365,
     "date": "2026-11-15",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "SAFETY",
           "SKI",
           "SWIMMING"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1398,
+    "date": "2026-12-14",
+    "startingOrder": [
+      "PSHAW",
+      "PLAINTIFF",
+      "PARER",
+      "POOH",
+      "DIRECTORY",
+      "MYRRH",
+      "FRANKINCENSE",
+      "PESTLE",
+      "SAGE",
+      "SIEVE",
+      "HARRUMPH",
+      "PALO SANTO",
+      "CANDIDE",
+      "SANDALWOOD",
+      "MANDOLINE",
+      "BAH"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "KITCHEN GADGETS",
+        "members": [
+          "MANDOLINE",
+          "PARER",
+          "PESTLE",
+          "SIEVE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "OLD-TIMEY EXPRESSIONS OF DISMISSAL",
+        "members": [
+          "BAH",
+          "HARRUMPH",
+          "POOH",
+          "PSHAW"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS BURNED FOR SCENT",
+        "members": [
+          "MYRRH",
+          "PALO SANTO",
+          "SAGE",
+          "SANDALWOOD"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "STARTING WITH SYNONYMS FOR FORTHRIGHT",
+        "members": [
+          "CANDIDE",
+          "DIRECTORY",
+          "FRANKINCENSE",
+          "PLAINTIFF"
         ]
       }
     ]
