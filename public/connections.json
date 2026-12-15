@@ -1,69 +1,5 @@
 [
   {
-    "id": 1365,
-    "date": "2026-11-15",
-    "startingOrder": [
-      "JET",
-      "TRAVEL",
-      "SLEEK",
-      "RECORD",
-      "REGISTRY",
-      "ARCHIVE",
-      "INCLINED",
-      "DRESS CODE",
-      "RAPSCALLION",
-      "ALL-TIME",
-      "RSVP",
-      "CARTESIAN",
-      "HISTORIC",
-      "ASTRAL",
-      "OCTONION",
-      "UNPRECEDENTED"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "UNMATCHED",
-        "members": [
-          "ALL-TIME",
-          "HISTORIC",
-          "RECORD",
-          "UNPRECEDENTED"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "WEDDING WEBSITE SECTIONS",
-        "members": [
-          "DRESS CODE",
-          "REGISTRY",
-          "RSVP",
-          "TRAVEL"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "___ PLANE",
-        "members": [
-          "ASTRAL",
-          "CARTESIAN",
-          "INCLINED",
-          "JET"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDING IN VEGETABLES IN THE ALLIUM FAMILY",
-        "members": [
-          "ARCHIVE",
-          "OCTONION",
-          "RAPSCALLION",
-          "SLEEK"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1363,
     "date": "2026-11-16",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "DIRECTORY",
           "FRANKINCENSE",
           "PLAINTIFF"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1401,
+    "date": "2026-12-15",
+    "startingOrder": [
+      "WHISK",
+      "WATER",
+      "WHIP",
+      "CREAM",
+      "BEAT",
+      "METAL",
+      "RIDE",
+      "BIRDCAGE",
+      "SLINKY",
+      "METER",
+      "HITTER",
+      "AUTO",
+      "RHYTHM",
+      "BRACES",
+      "WHEELS",
+      "TEMPO"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "ASPECTS OF MUSICAL TIMING",
+        "members": [
+          "BEAT",
+          "METER",
+          "RHYTHM",
+          "TEMPO"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS MADE WITH WIRE",
+        "members": [
+          "BIRDCAGE",
+          "BRACES",
+          "SLINKY",
+          "WHISK"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "SLANG FOR CAR",
+        "members": [
+          "AUTO",
+          "RIDE",
+          "WHEELS",
+          "WHIP"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "HEAVY ___",
+        "members": [
+          "CREAM",
+          "HITTER",
+          "METAL",
+          "WATER"
         ]
       }
     ]
