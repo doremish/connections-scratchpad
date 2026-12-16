@@ -1,69 +1,5 @@
 [
   {
-    "id": 1363,
-    "date": "2026-11-16",
-    "startingOrder": [
-      "IN LOVE",
-      "WONDERLAND",
-      "WATER",
-      "MELON",
-      "ONION",
-      "BLOCKBUSTER",
-      "GARDEN",
-      "FOLIAGE",
-      "SAUSAGE",
-      "GLOVES",
-      "ASLEEP",
-      "CHICKEN",
-      "CLEANING",
-      "CAMP",
-      "GUY",
-      "SCHOOL"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "SUMMER ___",
-        "members": [
-          "BLOCKBUSTER",
-          "CAMP",
-          "SAUSAGE",
-          "SCHOOL"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "SPRING ___",
-        "members": [
-          "CHICKEN",
-          "CLEANING",
-          "ONION",
-          "WATER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "WINTER ___",
-        "members": [
-          "GARDEN",
-          "GLOVES",
-          "MELON",
-          "WONDERLAND"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "FALL ___",
-        "members": [
-          "ASLEEP",
-          "FOLIAGE",
-          "GUY",
-          "IN LOVE"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1362,
     "date": "2026-11-17",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "HITTER",
           "METAL",
           "WATER"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1409,
+    "date": "2026-12-16",
+    "startingOrder": [
+      "WAYNE'S",
+      "WORLD",
+      "PARTY",
+      "TIME",
+      "GALAXY",
+      "VARIETY",
+      "BAND",
+      "LESSONS",
+      "WIRED",
+      "KART",
+      "TAPIRS",
+      "TEAM",
+      "RESEEDS",
+      "SQUAD",
+      "ESQUIRE",
+      "BROS."
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "GROUP",
+        "members": [
+          "BAND",
+          "PARTY",
+          "SQUAD",
+          "TEAM"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "MAGAZINES",
+        "members": [
+          "ESQUIRE",
+          "TIME",
+          "VARIETY",
+          "WIRED"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "SUPER MARIO ___ GAMES",
+        "members": [
+          "BROS.",
+          "GALAXY",
+          "KART",
+          "WORLD"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "HOMOPHONES OF WORDS MEANING \"DIMINISHES\"",
+        "members": [
+          "LESSONS",
+          "RESEEDS",
+          "TAPIRS",
+          "WAYNE'S"
         ]
       }
     ]
