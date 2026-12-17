@@ -1,69 +1,5 @@
 [
   {
-    "id": 1362,
-    "date": "2026-11-17",
-    "startingOrder": [
-      "KINGPIN",
-      "BLACKBIRD",
-      "FLOCK",
-      "AIRPLANE",
-      "COME TOGETHER",
-      "THEM",
-      "PIE",
-      "VALLEY",
-      "PENNY LANE",
-      "RYE",
-      "HELP",
-      "GATHER",
-      "SHAZAM",
-      "MASKED BALL",
-      "ASSEMBLE",
-      "SIXPENCE"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "CONVENE",
-        "members": [
-          "ASSEMBLE",
-          "COME TOGETHER",
-          "FLOCK",
-          "GATHER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS IN \"SING A SONG OF SIXPENCE\"",
-        "members": [
-          "BLACKBIRD",
-          "PIE",
-          "RYE",
-          "SIXPENCE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "FILMS WITH \"!\" IN THE TITLE",
-        "members": [
-          "AIRPLANE",
-          "HELP",
-          "SHAZAM",
-          "THEM"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDING IN BOWLING TERMS",
-        "members": [
-          "KINGPIN",
-          "MASKED BALL",
-          "PENNY LANE",
-          "VALLEY"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1375,
     "date": "2026-11-18",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "RESEEDS",
           "TAPIRS",
           "WAYNE'S"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1400,
+    "date": "2026-12-17",
+    "startingOrder": [
+      "OVERLOOK",
+      "HOPSCOTCH",
+      "KNITTING NEEDLES",
+      "REDRUM",
+      "JINX",
+      "MISS",
+      "TYPEWRITER",
+      "TWINS",
+      "MAHJONG TILES",
+      "GREAT MINDS",
+      "SKIP",
+      "VIRGIN",
+      "SAME",
+      "FRYE",
+      "TAP SHOES",
+      "OMIT"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "FAIL TO INCLUDE",
+        "members": [
+          "MISS",
+          "OMIT",
+          "OVERLOOK",
+          "SKIP"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS THAT MAKE A CLACKING SOUND",
+        "members": [
+          "KNITTING NEEDLES",
+          "MAHJONG TILES",
+          "TAP SHOES",
+          "TYPEWRITER"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS YOU SAY WHEN YOU DO THE SAME THING AS SOMEONE ELSE",
+        "members": [
+          "GREAT MINDS",
+          "JINX",
+          "SAME",
+          "TWINS"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "ENDING IN LIQUORS",
+        "members": [
+          "FRYE",
+          "HOPSCOTCH",
+          "REDRUM",
+          "VIRGIN"
         ]
       }
     ]
