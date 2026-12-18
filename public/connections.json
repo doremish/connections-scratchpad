@@ -1,69 +1,5 @@
 [
   {
-    "id": 1375,
-    "date": "2026-11-18",
-    "startingOrder": [
-      "NICE",
-      "HONEY",
-      "DEEP",
-      "YELLOW",
-      "SMALL",
-      "JUICY",
-      "DIJON",
-      "COMB",
-      "FRENCH",
-      "TOURS",
-      "BUZZ",
-      "VOCAL",
-      "SOUR",
-      "VENOM",
-      "OVOID",
-      "CANNES"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "DESCRIPTORS FOR A LEMON",
-        "members": [
-          "JUICY",
-          "OVOID",
-          "SOUR",
-          "YELLOW"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS BEES PRODUCE",
-        "members": [
-          "BUZZ",
-          "COMB",
-          "HONEY",
-          "VENOM"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "CITIES IN FRANCE",
-        "members": [
-          "CANNES",
-          "DIJON",
-          "NICE",
-          "TOURS"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "___ FRY",
-        "members": [
-          "DEEP",
-          "FRENCH",
-          "SMALL",
-          "VOCAL"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1373,
     "date": "2026-11-19",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "HOPSCOTCH",
           "REDRUM",
           "VIRGIN"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1411,
+    "date": "2026-12-18",
+    "startingOrder": [
+      "SONIC",
+      "BAND",
+      "MONKEY",
+      "HORSE",
+      "BARS",
+      "TAILS",
+      "TACKS",
+      "KNUCKLES",
+      "AUDIO",
+      "CUFFS",
+      "RINGS",
+      "COLLAR",
+      "ACOUSTIC",
+      "BEAM",
+      "LAPELS",
+      "PHONIC"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "RELATING TO SOUND",
+        "members": [
+          "ACOUSTIC",
+          "AUDIO",
+          "PHONIC",
+          "SONIC"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "GYMNASTICS APPARATUS",
+        "members": [
+          "BARS",
+          "BEAM",
+          "HORSE",
+          "RINGS"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "PARTS OF A TAILCOAT",
+        "members": [
+          "COLLAR",
+          "CUFFS",
+          "LAPELS",
+          "TAILS"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "BRASS ___",
+        "members": [
+          "BAND",
+          "KNUCKLES",
+          "MONKEY",
+          "TACKS"
         ]
       }
     ]
