@@ -1,69 +1,5 @@
 [
   {
-    "id": 1373,
-    "date": "2026-11-19",
-    "startingOrder": [
-      "UNDERGROUND",
-      "TUNNEL",
-      "CORD",
-      "CORK",
-      "SWITCH",
-      "EINSTEIN",
-      "HOTSHOT",
-      "BORE",
-      "SAP",
-      "PLUG",
-      "WOOD",
-      "HOUSING",
-      "DIG",
-      "GALANGAL",
-      "RESIN",
-      "BURROW"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "MAKE A HOLE IN THE GROUND",
-        "members": [
-          "BORE",
-          "BURROW",
-          "DIG",
-          "TUNNEL"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "MATERIALS OBTAINED FROM TREES",
-        "members": [
-          "CORK",
-          "RESIN",
-          "SAP",
-          "WOOD"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "PARTS OF AN ELECTRICAL APPLIANCE",
-        "members": [
-          "CORD",
-          "HOUSING",
-          "PLUG",
-          "SWITCH"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "START AND END WITH THE SAME THREE LETTERS",
-        "members": [
-          "EINSTEIN",
-          "GALANGAL",
-          "HOTSHOT",
-          "UNDERGROUND"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1364,
     "date": "2026-11-20",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "KNUCKLES",
           "MONKEY",
           "TACKS"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1408,
+    "date": "2026-12-19",
+    "startingOrder": [
+      "GREEN",
+      "FISH",
+      "COMMON",
+      "AQUARIUM",
+      "ARIEL",
+      "FILTER",
+      "QUAD",
+      "LEG",
+      "FERRET",
+      "TAG",
+      "CANCEL",
+      "FUMBLE",
+      "STICKER",
+      "SQUARE",
+      "ROOT",
+      "CAPTION"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "OPEN PUBLIC SPACES",
+        "members": [
+          "COMMON",
+          "GREEN",
+          "QUAD",
+          "SQUARE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "SOCIAL MEDIA PIC ADD-ONS",
+        "members": [
+          "CAPTION",
+          "FILTER",
+          "STICKER",
+          "TAG"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "RUMMAGE (AROUND)",
+        "members": [
+          "FERRET",
+          "FISH",
+          "FUMBLE",
+          "ROOT"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "ZODIAC SIGNS WITH LAST LETTER CHANGED",
+        "members": [
+          "AQUARIUM",
+          "ARIEL",
+          "CANCEL",
+          "LEG"
         ]
       }
     ]
