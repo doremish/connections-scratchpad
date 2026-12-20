@@ -1,69 +1,5 @@
 [
   {
-    "id": 1364,
-    "date": "2026-11-20",
-    "startingOrder": [
-      "BEAST",
-      "SPOT",
-      "CANDELABRA",
-      "TOY",
-      "TEACUP",
-      "COWSLIP",
-      "POCKET",
-      "CLOCK",
-      "REGISTER",
-      "DIPHTHONG",
-      "WIZARD",
-      "CATCH",
-      "MINIATURE",
-      "ACE",
-      "STUTTGARTER",
-      "MAVEN"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "PERSON WHO EXCELS AT SOMETHING",
-        "members": [
-          "ACE",
-          "BEAST",
-          "MAVEN",
-          "WIZARD"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "NOTICE",
-        "members": [
-          "CATCH",
-          "CLOCK",
-          "REGISTER",
-          "SPOT"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "DESCRIPTORS FOR SMALL ANIMALS",
-        "members": [
-          "MINIATURE",
-          "POCKET",
-          "TEACUP",
-          "TOY"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "ENDING IN LINGERIE",
-        "members": [
-          "CANDELABRA",
-          "COWSLIP",
-          "DIPHTHONG",
-          "STUTTGARTER"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1371,
     "date": "2026-11-21",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "ARIEL",
           "CANCEL",
           "LEG"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1407,
+    "date": "2026-12-20",
+    "startingOrder": [
+      "KING",
+      "CHIPMUNK",
+      "CRAYON",
+      "DINGHY",
+      "LINER",
+      "DENTIST",
+      "ANGEL",
+      "DUGOUT",
+      "CLIPPER",
+      "MOUND",
+      "STAIN",
+      "RAM",
+      "NICKEL",
+      "BULLPEN",
+      "GLOSS",
+      "BLEACHERS"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "BALLPARK AREAS",
+        "members": [
+          "BLEACHERS",
+          "BULLPEN",
+          "DUGOUT",
+          "MOUND"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "LIP MAKEUP FORMATS",
+        "members": [
+          "CRAYON",
+          "GLOSS",
+          "LINER",
+          "STAIN"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "MEMBER OF A LOS ANGELES PRO SPORTS TEAM",
+        "members": [
+          "ANGEL",
+          "CLIPPER",
+          "KING",
+          "RAM"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "STARTING WITH MINOR IMPERFECTIONS",
+        "members": [
+          "CHIPMUNK",
+          "DENTIST",
+          "DINGHY",
+          "NICKEL"
         ]
       }
     ]
