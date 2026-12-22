@@ -1,69 +1,5 @@
 [
   {
-    "id": 1370,
-    "date": "2026-11-22",
-    "startingOrder": [
-      "EYE",
-      "WHY",
-      "TEA",
-      "HEE",
-      "GEE",
-      "SEA",
-      "SAY",
-      "WEE",
-      "EWE",
-      "SLEW",
-      "WELL",
-      "GUM",
-      "BATH",
-      "HOST",
-      "WRAP",
-      "MASS"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "MULTITUDE",
-        "members": [
-          "HOST",
-          "MASS",
-          "SEA",
-          "SLEW"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "INTERJECTIONS BEFORE A REACTION",
-        "members": [
-          "GEE",
-          "SAY",
-          "WELL",
-          "WHY"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "BUBBLE ___",
-        "members": [
-          "BATH",
-          "GUM",
-          "TEA",
-          "WRAP"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "HOMOPHONES OF PRONOUNS",
-        "members": [
-          "EWE",
-          "EYE",
-          "HEE",
-          "WEE"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1376,
     "date": "2026-11-23",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "PIGEON",
           "RABBIT",
           "WORM"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1423,
+    "date": "2026-12-22",
+    "startingOrder": [
+      "BUTTON",
+      "HOT",
+      "CROSS",
+      "MOON",
+      "HOOK",
+      "FIELD",
+      "KNOB",
+      "SNAP",
+      "HANDLE",
+      "SWITCH",
+      "RIM",
+      "ADDRESS",
+      "JAB",
+      "SLIDER",
+      "TACKLE",
+      "UPPERCUT"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "DEAL WITH",
+        "members": [
+          "ADDRESS",
+          "FIELD",
+          "HANDLE",
+          "TACKLE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "BOXING PUNCHES",
+        "members": [
+          "CROSS",
+          "HOOK",
+          "JAB",
+          "UPPERCUT"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "INTERFACE CONTROLS",
+        "members": [
+          "BUTTON",
+          "KNOB",
+          "SLIDER",
+          "SWITCH"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "___SHOT",
+        "members": [
+          "HOT",
+          "MOON",
+          "RIM",
+          "SNAP"
         ]
       }
     ]
