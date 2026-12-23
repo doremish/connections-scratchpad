@@ -1,69 +1,5 @@
 [
   {
-    "id": 1376,
-    "date": "2026-11-23",
-    "startingOrder": [
-      "CHICKPEA",
-      "DISTANCE",
-      "LAMBDA",
-      "DOOM",
-      "IOTA",
-      "PUPIL",
-      "BLACK",
-      "ETA",
-      "NU",
-      "SHRED",
-      "THRASH",
-      "TRAFFIC",
-      "PARTICLE",
-      "CUBISM",
-      "ROUTE",
-      "MODICUM"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "TINY AMOUNT",
-        "members": [
-          "IOTA",
-          "MODICUM",
-          "PARTICLE",
-          "SHRED"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "INFO ON A NAVIGATION APP",
-        "members": [
-          "DISTANCE",
-          "ETA",
-          "ROUTE",
-          "TRAFFIC"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "METAL SUBGENRES",
-        "members": [
-          "BLACK",
-          "DOOM",
-          "NU",
-          "THRASH"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "STARTING WITH BABY ANIMALS",
-        "members": [
-          "CHICKPEA",
-          "CUBISM",
-          "LAMBDA",
-          "PUPIL"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1374,
     "date": "2026-11-24",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "MOON",
           "RIM",
           "SNAP"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1421,
+    "date": "2026-12-23",
+    "startingOrder": [
+      "HAN",
+      "CUT",
+      "WON",
+      "TANG",
+      "YUAN",
+      "JACK",
+      "SONG",
+      "GRAPE",
+      "CLEMENT",
+      "TRACK",
+      "YEN",
+      "NUMBER",
+      "RICK",
+      "ORANG",
+      "INDIANA",
+      "DONG"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "PIECE OF MUSIC",
+        "members": [
+          "CUT",
+          "NUMBER",
+          "SONG",
+          "TRACK"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "ASIAN CURRENCIES",
+        "members": [
+          "DONG",
+          "WON",
+          "YEN",
+          "YUAN"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "RECURRING HARRISON FORD CHARACTERS, FAMILIARLY",
+        "members": [
+          "HAN",
+          "INDIANA",
+          "JACK",
+          "RICK"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "STARTS OF CITRUS FRUITS",
+        "members": [
+          "CLEMENT",
+          "GRAPE",
+          "ORANG",
+          "TANG"
         ]
       }
     ]
