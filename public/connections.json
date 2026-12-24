@@ -1,69 +1,5 @@
 [
   {
-    "id": 1374,
-    "date": "2026-11-24",
-    "startingOrder": [
-      "PLAYGROUND",
-      "PAPER FAN",
-      "BIG BOX STORE",
-      "CRATER",
-      "ACCORDION",
-      "MOUNTAIN",
-      "TROMBONE",
-      "LINK",
-      "TANK",
-      "CUPCAKE LINER",
-      "AMINO ACID",
-      "MICROSCOPE",
-      "FIREPLACE BELLOWS",
-      "NOSEDIVE",
-      "POWERPOINT DECK",
-      "BOTTOM OUT"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "DROP DRAMATICALLY",
-        "members": [
-          "BOTTOM OUT",
-          "CRATER",
-          "NOSEDIVE",
-          "TANK"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS WITH PLEATED FOLDS",
-        "members": [
-          "ACCORDION",
-          "CUPCAKE LINER",
-          "FIREPLACE BELLOWS",
-          "PAPER FAN"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS WITH SLIDES",
-        "members": [
-          "MICROSCOPE",
-          "PLAYGROUND",
-          "POWERPOINT DECK",
-          "TROMBONE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS THAT FORM CHAINS",
-        "members": [
-          "AMINO ACID",
-          "BIG BOX STORE",
-          "LINK",
-          "MOUNTAIN"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1372,
     "date": "2026-11-25",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "GRAPE",
           "ORANG",
           "TANG"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1420,
+    "date": "2026-12-24",
+    "startingOrder": [
+      "CHAPTER",
+      "SCORE",
+      "VOLUME",
+      "PERIOD",
+      "MASSAGE",
+      "AREA",
+      "KNEAD",
+      "CLOCKWISE",
+      "PROOF",
+      "ULTRASOUND",
+      "STAGE",
+      "ANGLE",
+      "INSPIRATIONAL",
+      "BAKE",
+      "LENGTH",
+      "PHASE"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "STRETCH OF TIME",
+        "members": [
+          "CHAPTER",
+          "PERIOD",
+          "PHASE",
+          "STAGE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "THINGS CALCULATED IN GEOMETRY",
+        "members": [
+          "ANGLE",
+          "AREA",
+          "LENGTH",
+          "VOLUME"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "BREADMAKING VERBS",
+        "members": [
+          "BAKE",
+          "KNEAD",
+          "PROOF",
+          "SCORE"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "ENDING IN SYNONYMS FOR \"PRUDENT\"",
+        "members": [
+          "CLOCKWISE",
+          "INSPIRATIONAL",
+          "MASSAGE",
+          "ULTRASOUND"
         ]
       }
     ]
