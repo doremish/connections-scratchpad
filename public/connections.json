@@ -1,69 +1,5 @@
 [
   {
-    "id": 1372,
-    "date": "2026-11-25",
-    "startingOrder": [
-      "EAGLE",
-      "PILE",
-      "HALF-PIPE",
-      "DIMENSIONS",
-      "OLLIE",
-      "SHOULDER",
-      "WEAVE",
-      "NECK PILLOW",
-      "RAMP",
-      "PARABOLA",
-      "OODLE",
-      "MEDIAN",
-      "HORSESHOE",
-      "MATERIAL",
-      "LANE",
-      "OBERMAN"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "PARTS OF A FREEWAY",
-        "members": [
-          "LANE",
-          "MEDIAN",
-          "RAMP",
-          "SHOULDER"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "U-SHAPED THINGS",
-        "members": [
-          "HALF-PIPE",
-          "HORSESHOE",
-          "NECK PILLOW",
-          "PARABOLA"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "RUG SPECIFICATIONS",
-        "members": [
-          "DIMENSIONS",
-          "MATERIAL",
-          "PILE",
-          "WEAVE"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "DOGS BREEDS MINUS FIRST LETTER",
-        "members": [
-          "EAGLE",
-          "OBERMAN",
-          "OLLIE",
-          "OODLE"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1382,
     "date": "2026-11-26",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "INSPIRATIONAL",
           "MASSAGE",
           "ULTRASOUND"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1404,
+    "date": "2026-12-25",
+    "startingOrder": [
+      "🎅🏻",
+      "🌲",
+      "🎁",
+      "❄️",
+      "LITTLE",
+      "LONG",
+      "PERFECT",
+      "SAINT",
+      "FUTURE",
+      "BATON",
+      "FINGERPRINT",
+      "YEARN",
+      "ZEBRA STRIPES",
+      "PAST",
+      "ACHE",
+      "DNA"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "FAMOUSLY UNIQUE THINGS",
+        "members": [
+          "DNA",
+          "FINGERPRINT",
+          "ZEBRA STRIPES",
+          "❄️"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "FEEL A STRONG DESIRE (FOR)",
+        "members": [
+          "ACHE",
+          "LONG",
+          "YEARN",
+          "🌲"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "WORDS IN VERB TENSE NAMES",
+        "members": [
+          "FUTURE",
+          "PAST",
+          "PERFECT",
+          "🎁"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "FIRST WORDS IN U.S. STATE CAPITAL NAMES",
+        "members": [
+          "BATON",
+          "LITTLE",
+          "SAINT",
+          "🎅🏻"
         ]
       }
     ]
