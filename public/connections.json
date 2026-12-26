@@ -1,69 +1,5 @@
 [
   {
-    "id": 1382,
-    "date": "2026-11-26",
-    "startingOrder": [
-      "BEER",
-      "BOTTLE OF CHAMPAGNE",
-      "BUBBLEGUM",
-      "BOWLING",
-      "POPCORN",
-      "CARNATION",
-      "WHEELIE",
-      "DONUTS",
-      "BLUSH",
-      "COMPACT",
-      "TELEVISION",
-      "MANUAL",
-      "HYBRID",
-      "CORAL",
-      "THE QUESTION",
-      "CONVERTIBLE"
-    ],
-    "answers": [
-      {
-        "level": -1,
-        "group": "SHADES OF PINK",
-        "members": [
-          "BLUSH",
-          "BUBBLEGUM",
-          "CARNATION",
-          "CORAL"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "KINDS OF CARS",
-        "members": [
-          "COMPACT",
-          "CONVERTIBLE",
-          "HYBRID",
-          "MANUAL"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS HOMER SIMPSON LIKES",
-        "members": [
-          "BEER",
-          "BOWLING",
-          "DONUTS",
-          "TELEVISION"
-        ]
-      },
-      {
-        "level": -1,
-        "group": "THINGS THAT ARE POPPED",
-        "members": [
-          "BOTTLE OF CHAMPAGNE",
-          "POPCORN",
-          "THE QUESTION",
-          "WHEELIE"
-        ]
-      }
-    ]
-  },
-  {
     "id": 1383,
     "date": "2026-11-27",
     "startingOrder": [
@@ -1915,6 +1851,70 @@
           "LITTLE",
           "SAINT",
           "🎅🏻"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 1417,
+    "date": "2026-12-26",
+    "startingOrder": [
+      "BOB",
+      "FRY",
+      "NON",
+      "NOD",
+      "TOT",
+      "MOM",
+      "BOP",
+      "DIS",
+      "BLUE",
+      "SKIN",
+      "UN",
+      "BOUNCE",
+      "SKINNY",
+      "ANTI",
+      "BOYFRIEND",
+      "CHIP"
+    ],
+    "answers": [
+      {
+        "level": -1,
+        "group": "NEGATIVE PREFIXES",
+        "members": [
+          "ANTI",
+          "DIS",
+          "NON",
+          "UN"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "MOVE UP AND DOWN",
+        "members": [
+          "BOB",
+          "BOP",
+          "BOUNCE",
+          "NOD"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "KINDS OF JEANS",
+        "members": [
+          "BLUE",
+          "BOYFRIEND",
+          "MOM",
+          "SKINNY"
+        ]
+      },
+      {
+        "level": -1,
+        "group": "UNIT OF A POTATO-BASED SNACK",
+        "members": [
+          "CHIP",
+          "FRY",
+          "SKIN",
+          "TOT"
         ]
       }
     ]
